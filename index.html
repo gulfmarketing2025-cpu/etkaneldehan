@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إتقان الدهان | دهانات فاخرة للفلل والشقق والمكاتب في السعودية</title>
+<meta name="description" content="إتقان الدهان - شركة متخصصة في دهانات الجدران الداخلية والخارجية، الفلل، الشقق، المكاتب، والأخشاب. جودة عالية، خامات أصلية، التزام بالمواعيد.">
+<meta name="keywords" content="دهانات, دهان فلل, دهان شقق, دهان مكاتب, دهان أبواب خشبية, السعودية, دهان احترافي">
+
+<meta property="og:title" content="إتقان الدهان | لأن الجودة تبدأ من أول لمسة">
+<meta property="og:description" content="نقدم خدمات دهانات الجدران والأخشاب والفلل والشقق والمكاتب باستخدام أفضل أنواع الدهانات وأحدث تقنيات التنفيذ.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="1.jpg">
+<meta property="og:locale" content="ar_SA">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "إتقان الدهان",
+  "image": "1.jpg",
+  "description": "شركة متخصصة في دهانات الجدران الداخلية والخارجية، الفلل، الشقق، المكاتب، والأخشاب",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "SA"
+  },
+  "telephone": "+966500000000",
+  "priceRange": "$$",
+  "areaServed": "SA"
+}
+</script>
+
+<style>
+:root{
+  --navy: #0F172A;
+  --navy-light: #16213E;
+  --royal: #1D4ED8;
+  --blue: #2563EB;
+  --sky: #38BDF8;
+  --soft: #7DD3FC;
+  --pale: #E0F2FE;
+  --white: #FFFFFF;
+  --gray: #F8FAFC;
+  --grad-main: linear-gradient(135deg, var(--royal), var(--sky));
+  --grad-deep: linear-gradient(135deg, var(--navy), #1E3A8A 50%, var(--royal));
+  --shadow-soft: 0 20px 60px -15px rgba(29,78,216,0.25);
+  --shadow-card: 0 10px 40px -10px rgba(15,23,42,0.12);
+  --radius: 24px;
+  --radius-sm: 14px;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Tajawal', sans-serif;
+  background:var(--white);
+  color:var(--navy);
+  overflow-x:hidden;
+  line-height:1.8;
+}
+h1,h2,h3,h4{font-family:'Cairo', sans-serif;}
+img{max-width:100%;display:block;}
+a{text-decoration:none;color:inherit;}
+ul{list-style:none;}
+.container{max-width:1280px;margin:0 auto;padding:0 24px;}
+section{position:relative;padding:120px 0;}
+
+/* Loading Screen */
+#loader{
+  position:fixed;inset:0;background:var(--navy);z-index:9999;
+  display:flex;align-items:center;justify-content:center;
+  transition:opacity .6s ease, visibility .6s ease;
+}
+#loader.hide{opacity:0;visibility:hidden;}
+.loader-logo{
+  font-family:'Cairo',sans-serif;font-weight:800;font-size:2.2rem;color:#fff;
+  position:relative;
+}
+.loader-logo::after{
+  content:'';position:absolute;bottom:-14px;right:0;left:0;height:3px;
+  background:var(--grad-main);
+  animation:loadbar 1.4s ease-in-out infinite;
+  border-radius:10px;
+}
+@keyframes loadbar{
+  0%{transform:scaleX(0);transform-origin:right;}
+  50%{transform:scaleX(1);transform-origin:right;}
+  51%{transform-origin:left;}
+  100%{transform:scaleX(0);transform-origin:left;}
+}
+
+/* Floating shapes / glow */
+.glow-shape{
+  position:absolute;border-radius:50%;
+  filter:blur(80px);
+  opacity:.35;
+  z-index:0;
+  pointer-events:none;
+}
+
+/* Header */
+header{
+  position:fixed;top:0;right:0;left:0;z-index:1000;
+  padding:22px 0;
+  transition:all .4s ease;
+}
+header.scrolled{
+  padding:14px 0;
+  background:rgba(15,23,42,0.75);
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+  box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+header .container{display:flex;align-items:center;justify-content:space-between;}
+.logo{
+  font-family:'Cairo',sans-serif;font-weight:800;font-size:1.6rem;color:#fff;
+  letter-spacing:.5px;
+}
+nav ul{display:flex;gap:34px;}
+nav a{
+  color:#fff;font-weight:500;font-size:.97rem;position:relative;
+  opacity:.9;transition:opacity .3s;
+}
+nav a::after{
+  content:'';position:absolute;bottom:-6px;right:0;width:0;height:2px;
+  background:var(--sky);transition:width .3s ease;
+}
+nav a:hover{opacity:1;}
+nav a:hover::after{width:100%;}
+.cta-btn{
+  background:var(--grad-main);
+  color:#fff !important;
+  padding:13px 30px;
+  border-radius:50px;
+  font-weight:700;
+  font-size:.92rem;
+  box-shadow:0 8px 25px rgba(37,99,235,0.4);
+  transition:transform .3s ease, box-shadow .3s ease;
+  display:inline-block;
+}
+.cta-btn:hover{transform:translateY(-3px);box-shadow:0 14px 35px rgba(37,99,235,0.55);}
+.menu-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;z-index:1001;}
+.menu-toggle span{width:26px;height:2px;background:#fff;border-radius:2px;}
+
+/* Hero */
+.hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  background:var(--grad-deep);
+  position:relative;
+  overflow:hidden;
+  padding-top:120px;
+}
+.hero .container{
+  display:grid;
+  grid-template-columns:1.1fr 1fr;
+  gap:60px;
+  align-items:center;
+  position:relative;
+  z-index:2;
+}
+.hero-text{color:#fff;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(56,189,248,0.12);
+  border:1px solid rgba(56,189,248,0.3);
+  padding:8px 18px;border-radius:50px;
+  font-size:.85rem;color:var(--soft);font-weight:600;
+  margin-bottom:24px;
+}
+.hero-text h1{
+  font-size:3.6rem;font-weight:900;line-height:1.15;
+  background:linear-gradient(135deg,#fff, var(--soft));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  margin-bottom:14px;
+}
+.hero-text h2{
+  font-size:1.5rem;font-weight:600;color:var(--soft);margin-bottom:24px;
+}
+.hero-text p{
+  font-size:1.05rem;color:rgba(255,255,255,0.78);max-width:560px;margin-bottom:38px;
+}
+.hero-buttons{display:flex;gap:16px;flex-wrap:wrap;}
+.btn-outline{
+  padding:13px 28px;border-radius:50px;border:1.5px solid rgba(255,255,255,0.3);
+  color:#fff;font-weight:600;font-size:.95rem;transition:all .3s;
+  display:inline-flex;align-items:center;gap:8px;
+}
+.btn-outline:hover{background:rgba(255,255,255,0.1);border-color:var(--sky);}
+.btn-whatsapp{
+  padding:13px 28px;border-radius:50px;background:#fff;color:var(--navy);
+  font-weight:700;font-size:.95rem;display:inline-flex;align-items:center;gap:8px;
+  transition:all .3s;
+}
+.btn-whatsapp:hover{transform:translateY(-3px);}
+
+.hero-image-wrap{
+  position:relative;display:flex;align-items:center;justify-content:center;
+  min-height:480px;
+}
+.hero-image-wrap .glow-shape{
+  width:380px;height:380px;background:var(--sky);
+  top:50%;left:50%;transform:translate(-50%,-50%);
+}
+.hero-img{
+  position:relative;z-index:2;
+  max-height:520px;width:100%;
+  object-fit:contain;
+  animation:floatY 5s ease-in-out infinite;
+  filter:drop-shadow(0 30px 50px rgba(0,0,0,0.4));
+}
+@keyframes floatY{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-22px);}
+}
+
+/* Section heading */
+.section-head{text-align:center;max-width:680px;margin:0 auto 64px;}
+.section-head .eyebrow{
+  background:rgba(37,99,235,0.08);border-color:rgba(37,99,235,0.2);color:var(--blue);
+}
+.section-head h2{
+  font-size:2.5rem;font-weight:800;color:var(--navy);margin-bottom:16px;
+}
+.section-head p{color:#64748B;font-size:1.05rem;}
+
+/* Services */
+.services-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:26px;
+}
+.service-card{
+  background:var(--white);
+  border:1px solid #EEF2F7;
+  border-radius:var(--radius);
+  padding:38px 28px;
+  box-shadow:var(--shadow-card);
+  transition:transform .4s ease, box-shadow .4s ease;
+  position:relative;
+  overflow:hidden;
+}
+.service-card::before{
+  content:'';position:absolute;inset:0;
+  background:var(--grad-main);opacity:0;transition:opacity .4s;
+  z-index:0;
+}
+.service-card:hover{transform:translateY(-10px);box-shadow:var(--shadow-soft);}
+.service-card:hover::before{opacity:1;}
+.service-card *{position:relative;z-index:1;}
+.service-icon{
+  width:60px;height:60px;border-radius:16px;
+  background:var(--pale);
+  display:flex;align-items:center;justify-content:center;
+  margin-bottom:22px;color:var(--royal);
+  transition:all .4s;
+}
+.service-card:hover .service-icon{background:rgba(255,255,255,0.2);color:#fff;}
+.service-card h3{font-size:1.15rem;font-weight:700;margin-bottom:10px;transition:color .4s;}
+.service-card:hover h3{color:#fff;}
+.service-card p{font-size:.92rem;color:#64748B;transition:color .4s;}
+.service-card:hover p{color:rgba(255,255,255,0.85);}
+
+/* Gallery */
+.gallery-section{background:var(--navy);}
+.gallery-section .section-head h2{color:#fff;}
+.gallery-section .section-head p{color:rgba(255,255,255,0.6);}
+.gallery-section .eyebrow{background:rgba(56,189,248,0.12);border-color:rgba(56,189,248,0.3);color:var(--soft);}
+.masonry{
+  columns:3 220px;column-gap:20px;
+}
+.masonry-item{
+  break-inside:avoid;margin-bottom:20px;border-radius:18px;overflow:hidden;
+  position:relative;cursor:pointer;
+}
+.masonry-item img{
+  width:100%;transition:transform .6s ease;
+}
+.masonry-item::after{
+  content:'⤢';position:absolute;inset:0;
+  display:flex;align-items:center;justify-content:center;
+  font-size:2rem;color:#fff;
+  background:rgba(15,23,42,0.55);
+  opacity:0;transition:opacity .4s;
+}
+.masonry-item:hover img{transform:scale(1.08);}
+.masonry-item:hover::after{opacity:1;}
+
+/* lightbox */
+#lightbox{
+  position:fixed;inset:0;background:rgba(15,23,42,0.95);
+  z-index:2000;display:none;align-items:center;justify-content:center;
+  padding:40px;
+}
+#lightbox img{max-width:90%;max-height:85vh;border-radius:14px;}
+#lightbox .close-lb{
+  position:absolute;top:30px;left:30px;color:#fff;font-size:2rem;cursor:pointer;
+}
+
+/* Why us */
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;}
+.why-card{
+  text-align:center;padding:36px 20px;border-radius:var(--radius-sm);
+  background:var(--gray);transition:all .4s;
+}
+.why-card:hover{background:var(--white);box-shadow:var(--shadow-card);transform:translateY(-6px);}
+.why-num{
+  width:54px;height:54px;border-radius:50%;background:var(--grad-main);
+  color:#fff;display:flex;align-items:center;justify-content:center;
+  margin:0 auto 18px;font-weight:800;
+}
+.why-card h3{font-size:1.05rem;font-weight:700;}
+
+/* counters */
+.counters{
+  background:var(--grad-deep);
+  border-radius:var(--radius);
+  padding:60px 40px;
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:30px;margin-top:80px;
+  position:relative;overflow:hidden;
+}
+.counter-item{text-align:center;color:#fff;}
+.counter-num{font-size:2.8rem;font-weight:900;color:var(--soft);font-family:'Cairo',sans-serif;}
+.counter-label{font-size:.95rem;color:rgba(255,255,255,0.75);margin-top:6px;}
+
+/* Reviews */
+.reviews-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;}
+.review-card{
+  background:var(--white);border-radius:var(--radius-sm);
+  padding:32px 26px;box-shadow:var(--shadow-card);
+  border-top:3px solid var(--sky);
+  position:relative;
+}
+.review-stars{color:#FBBF24;font-size:.9rem;margin-bottom:14px;}
+.review-card p{font-size:.95rem;color:#475569;margin-bottom:18px;}
+.review-name{font-weight:700;font-size:.92rem;color:var(--navy);}
+
+/* FAQ */
+.faq-list{max-width:780px;margin:0 auto;}
+.faq-item{
+  background:var(--gray);border-radius:16px;margin-bottom:16px;overflow:hidden;
+  border:1px solid #EEF2F7;
+}
+.faq-q{
+  padding:22px 28px;display:flex;justify-content:space-between;align-items:center;
+  cursor:pointer;font-weight:700;font-size:1.02rem;
+}
+.faq-icon{
+  width:30px;height:30px;border-radius:50%;background:var(--pale);color:var(--royal);
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  transition:transform .4s;font-size:1.2rem;
+}
+.faq-item.active .faq-icon{transform:rotate(45deg);background:var(--grad-main);color:#fff;}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .4s ease;
+  padding:0 28px;
+}
+.faq-item.active .faq-a{max-height:200px;padding:0 28px 24px;}
+.faq-a p{color:#64748B;font-size:.95rem;}
+
+/* CTA section */
+.cta-section{
+  background:var(--grad-deep);
+  border-radius:var(--radius);
+  margin:0 24px;
+  padding:90px 40px;
+  text-align:center;
+  position:relative;overflow:hidden;
+}
+.cta-section h2{font-size:2.6rem;font-weight:900;color:#fff;margin-bottom:18px;}
+.cta-section p{color:rgba(255,255,255,0.75);max-width:560px;margin:0 auto 36px;}
+.cta-section .hero-buttons{justify-content:center;}
+
+/* Footer */
+footer{background:var(--navy);color:rgba(255,255,255,0.7);padding:70px 0 30px;}
+.footer-top{
+  display:flex;justify-content:space-between;align-items:flex-start;
+  flex-wrap:wrap;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,0.08);
+}
+.footer-logo{font-family:'Cairo',sans-serif;font-weight:800;font-size:1.5rem;color:#fff;margin-bottom:14px;}
+.footer-top p{max-width:380px;font-size:.92rem;}
+.footer-nav{display:flex;gap:50px;flex-wrap:wrap;}
+.footer-col h4{color:#fff;font-size:1rem;margin-bottom:16px;}
+.footer-col ul li{margin-bottom:10px;font-size:.9rem;}
+.footer-col ul li a:hover{color:var(--sky);}
+.footer-bottom{
+  padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
+  font-size:.85rem;
+}
+.footer-bottom a.credit{
+  color:var(--soft);
+  text-decoration:none;
+  border-bottom:none;
+  transition:color .3s ease;
+}
+.footer-bottom a.credit:hover{color:var(--sky);}
+
+/* Floating buttons */
+.floating-btns{
+  position:fixed;bottom:30px;left:30px;z-index:900;
+  display:flex;flex-direction:column;gap:14px;
+}
+.fbtn{
+  width:58px;height:58px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  color:#fff;box-shadow:0 10px 30px rgba(0,0,0,0.25);
+  transition:transform .3s;
+}
+.fbtn:hover{transform:scale(1.1);}
+.fbtn.whatsapp{background:#25D366;}
+.fbtn.call{background:var(--grad-main);}
+
+/* scroll reveal */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .8s ease, transform .8s ease;}
+.reveal.in{opacity:1;transform:translateY(0);}
+
+/* Responsive */
+@media(max-width:980px){
+  .hero .container{grid-template-columns:1fr;text-align:center;}
+  .hero-text p{margin-left:auto;margin-right:auto;}
+  .hero-buttons{justify-content:center;}
+  .services-grid{grid-template-columns:repeat(2,1fr);}
+  .why-grid{grid-template-columns:repeat(2,1fr);}
+  .reviews-grid{grid-template-columns:repeat(2,1fr);}
+  .counters{grid-template-columns:repeat(2,1fr);}
+  nav, .cta-btn.desktop-only{display:none;}
+  .menu-toggle{display:flex;}
+  .hero-text h1{font-size:2.6rem;}
+}
+@media(max-width:600px){
+  section{padding:80px 0;}
+  .services-grid,.why-grid,.reviews-grid{grid-template-columns:1fr;}
+  .counters{grid-template-columns:1fr;padding:40px 24px;}
+  .masonry{columns:1;}
+  .cta-section{margin:0 14px;padding:60px 24px;}
+  .footer-top{flex-direction:column;}
+}
+
+/* Mobile nav drawer */
+.mobile-nav{
+  position:fixed;top:0;left:0;right:0;bottom:0;background:var(--navy);
+  z-index:1500;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:30px;transform:translateY(-100%);transition:transform .5s ease;
+}
+.mobile-nav.open{transform:translateY(0);}
+.mobile-nav a{color:#fff;font-size:1.3rem;font-weight:700;}
+.mobile-nav .close-m{position:absolute;top:30px;left:30px;color:#fff;font-size:1.8rem;}
+</style>
+</head>
+<body>
+
+<div id="loader"><div class="loader-logo">إتقان الدهان</div></div>
+
+<!-- Header -->
+<header id="siteHeader">
+  <div class="container">
+    <a href="#home" class="logo">إتقان الدهان</a>
+    <nav>
+      <ul>
+        <li><a href="#home">الرئيسية</a></li>
+        <li><a href="#services">خدماتنا</a></li>
+        <li><a href="#gallery">معرض الأعمال</a></li>
+        <li><a href="#why">لماذا نحن</a></li>
+        <li><a href="#reviews">آراء العملاء</a></li>
+        <li><a href="#faq">الأسئلة الشائعة</a></li>
+        <li><a href="#contact">اتصل بنا</a></li>
+      </ul>
+    </nav>
+    <a href="#contact" class="cta-btn desktop-only">اطلب عرض سعر</a>
+    <div class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></div>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <div class="close-m" id="closeMobile">✕</div>
+  <a href="#home">الرئيسية</a>
+  <a href="#services">خدماتنا</a>
+  <a href="#gallery">معرض الأعمال</a>
+  <a href="#why">لماذا نحن</a>
+  <a href="#reviews">آراء العملاء</a>
+  <a href="#faq">الأسئلة الشائعة</a>
+  <a href="#contact">اتصل بنا</a>
+  <a href="#contact" class="cta-btn">اطلب عرض سعر</a>
+</div>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="glow-shape" style="width:500px;height:500px;background:var(--royal);top:-150px;right:-150px;"></div>
+  <div class="glow-shape" style="width:400px;height:400px;background:var(--sky);bottom:-100px;left:10%;"></div>
+  <div class="container">
+    <div class="hero-text reveal">
+      <span class="eyebrow">✨ خبرة وجودة لا تقبل التنازل</span>
+      <h1>إتقان الدهان</h1>
+      <h2>لأن الجودة تبدأ من أول لمسة</h2>
+      <p>نقدم خدمات دهانات الجدران والأخشاب والفلل والشقق والمكاتب باستخدام أفضل أنواع الدهانات وأحدث تقنيات التنفيذ للحصول على تشطيبات احترافية تضيف قيمة وجمالاً يدوم لسنوات.</p>
+      <div class="hero-buttons">
+        <a href="tel:+966500000000" class="btn-outline">📞 اتصل الآن</a>
+        <a href="https://wa.me/966500000000" class="btn-whatsapp">💬 واتساب</a>
+        <a href="#contact" class="cta-btn">اطلب عرض سعر</a>
+      </div>
+    </div>
+    <div class="hero-image-wrap reveal">
+      <div class="glow-shape"></div>
+      <img src="1.jpg" alt="إتقان الدهان - تشطيبات دهانات فاخرة" class="hero-img">
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">خدماتنا</span>
+      <h2>خدمات دهانات شاملة لكل احتياجاتك</h2>
+      <p>فريق متخصص يقدم حلول دهانات متكاملة للفلل والشقق والمكاتب بأعلى معايير الجودة والاحترافية.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M9 21V8l3-5 3 5v13"/></svg>
+        </div>
+        <h3>دهانات الجدران الداخلية</h3>
+        <p>تشطيبات داخلية بأحدث الألوان وأعلى جودة.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        </div>
+        <h3>دهانات الجدران الخارجية</h3>
+        <p>دهانات مقاومة للعوامل الجوية.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
+        </div>
+        <h3>دهانات الفلل</h3>
+        <p>تشطيبات فاخرة تناسب الفلل الحديثة.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 4v16"/></svg>
+        </div>
+        <h3>دهانات الشقق</h3>
+        <p>تجديد كامل لجميع الغرف بألوان عصرية.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>
+        </div>
+        <h3>دهانات المكاتب</h3>
+        <p>بيئات عمل احترافية بألوان راقية.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="1"/><circle cx="15" cy="12" r="1"/></svg>
+        </div>
+        <h3>دهانات الأبواب الخشبية</h3>
+        <p>إعادة دهان وتجديد جميع الأبواب الخشبية.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M4 12h16"/></svg>
+        </div>
+        <h3>دهانات البوابات</h3>
+        <p>تشطيب احترافي للبوابات الخشبية والحديدية.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        </div>
+        <h3>تجديد الديكورات الخشبية</h3>
+        <p>إعادة الحياة للمكتبات والدواليب والديكورات الخشبية.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery" class="gallery-section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">أعمالنا</span>
+      <h2>معرض أعمالنا</h2>
+      <p>نماذج حقيقية من مشاريعنا المنفذة بأعلى مستويات الجودة والدقة.</p>
+    </div>
+    <div class="masonry">
+      <div class="masonry-item reveal" onclick="openLightbox('1.jpg')"><img src="1.jpg" loading="lazy" alt="مشروع دهان 1"></div>
+      <div class="masonry-item reveal" onclick="openLightbox('2.jpg')"><img src="2.jpg" loading="lazy" alt="مشروع دهان 2"></div>
+      <div class="masonry-item reveal" onclick="openLightbox('3.jpg')"><img src="3.jpg" loading="lazy" alt="مشروع دهان 3"></div>
+      <div class="masonry-item reveal" onclick="openLightbox('4.jpg')"><img src="4.jpg" loading="lazy" alt="مشروع دهان 4"></div>
+      <div class="masonry-item reveal" onclick="openLightbox('5.jpg')"><img src="5.jpg" loading="lazy" alt="مشروع دهان 5"></div>
+    </div>
+  </div>
+</section>
+
+<div id="lightbox" onclick="closeLightbox()">
+  <span class="close-lb">✕</span>
+  <img id="lightbox-img" src="" alt="عرض الصورة">
+</div>
+
+<!-- Why us -->
+<section id="why">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">لماذا نحن</span>
+      <h2>لماذا تختار إتقان الدهان؟</h2>
+      <p>نلتزم بأعلى معايير الجودة في كل تفصيلة من تفاصيل العمل.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal"><div class="why-num">١</div><h3>جودة عالية</h3></div>
+      <div class="why-card reveal"><div class="why-num">٢</div><h3>خامات أصلية</h3></div>
+      <div class="why-card reveal"><div class="why-num">٣</div><h3>خبرة طويلة</h3></div>
+      <div class="why-card reveal"><div class="why-num">٤</div><h3>أسعار مناسبة</h3></div>
+      <div class="why-card reveal"><div class="why-num">٥</div><h3>تنفيذ سريع</h3></div>
+      <div class="why-card reveal"><div class="why-num">٦</div><h3>التزام بالمواعيد</h3></div>
+      <div class="why-card reveal"><div class="why-num">٧</div><h3>فريق محترف</h3></div>
+      <div class="why-card reveal"><div class="why-num">٨</div><h3>ضمان على الجودة</h3></div>
+    </div>
+
+    <div class="counters reveal">
+      <div class="counter-item"><div class="counter-num" data-target="850">0</div><div class="counter-label">مشروع منجز</div></div>
+      <div class="counter-item"><div class="counter-num" data-target="12">0</div><div class="counter-label">سنوات خبرة</div></div>
+      <div class="counter-item"><div class="counter-num" data-target="98">0</div><div class="counter-label">نسبة الرضا %</div></div>
+      <div class="counter-item"><div class="counter-num" data-target="40">0</div><div class="counter-label">فني محترف</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section id="reviews" style="background:var(--gray);">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">آراء العملاء</span>
+      <h2>ماذا يقول عملاؤنا</h2>
+      <p>ثقة عملائنا هي شهادتنا الحقيقية على جودة العمل.</p>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p>"شغل احترافي وجودة ممتازة."</p>
+        <div class="review-name">عميل راضٍ</div>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p>"الألوان طلعت أجمل من المتوقع."</p>
+        <div class="review-name">عميلة راضية</div>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p>"ملتزمين بالمواعيد والتنفيذ نظيف جداً."</p>
+        <div class="review-name">صاحب فيلا</div>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p>"أنصح بالتعامل معهم بكل ثقة."</p>
+        <div class="review-name">مدير مكتب</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">الأسئلة الشائعة</span>
+      <h2>كل ما تريد معرفته</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <div class="faq-q">كم تستغرق أعمال الدهانات؟ <span class="faq-icon">+</span></div>
+        <div class="faq-a"><p>تختلف المدة حسب حجم المشروع، لكننا نلتزم بجدول زمني واضح ودقيق يتم الاتفاق عليه مسبقاً.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q">هل يوجد ضمان؟ <span class="faq-icon">+</span></div>
+        <div class="faq-a"><p>نعم، نقدم ضماناً شاملاً على جودة التنفيذ والخامات المستخدمة في جميع مشاريعنا.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q">هل تساعدون في اختيار الألوان؟ <span class="faq-icon">+</span></div>
+        <div class="faq-a"><p>بالتأكيد، فريقنا المتخصص يقدم استشارة مجانية لاختيار الألوان والتشطيبات المناسبة لمساحتك.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q">ما أفضل أنواع الدهانات؟ <span class="faq-icon">+</span></div>
+        <div class="faq-a"><p>نستخدم خامات أصلية عالية الجودة من أفضل الماركات العالمية والمحلية المعتمدة.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q">هل تقدمون معاينة مجانية؟ <span class="faq-icon">+</span></div>
+        <div class="faq-a"><p>نعم، نوفر معاينة ميدانية مجانية لتقييم المشروع وتقديم عرض سعر دقيق.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact CTA -->
+<section id="contact" style="padding-top:0;padding-bottom:140px;">
+  <div class="container">
+    <div class="cta-section reveal">
+      <div class="glow-shape" style="width:300px;height:300px;background:var(--sky);top:-80px;right:10%;"></div>
+      <h2>جاهز لتجديد منزلك؟</h2>
+      <p>احصل على أفضل خدمات الدهانات والتشطيبات الحديثة بأعلى جودة وأفضل الأسعار.</p>
+      <div class="hero-buttons">
+        <a href="tel:+966500000000" class="btn-outline" style="border-color:rgba(255,255,255,0.4);">📞 اتصال الآن</a>
+        <a href="https://wa.me/966500000000" class="btn-whatsapp">💬 واتساب</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo">إتقان الدهان</div>
+        <p>خبـراء دهانات الجدران والأخشاب والتشطيبات الحديثة.</p>
+      </div>
+      <div class="footer-nav">
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="#services">خدماتنا</a></li>
+            <li><a href="#gallery">معرض الأعمال</a></li>
+            <li><a href="#reviews">آراء العملاء</a></li>
+            <li><a href="#faq">الأسئلة الشائعة</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>تواصل معنا</h4>
+          <ul>
+            <li>📞 0500000000</li>
+            <li>💬 واتساب</li>
+            <li>📍 المملكة العربية السعودية</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 إتقان الدهان. جميع الحقوق محفوظة.</span>
+      <span>تصميم: <a href="https://gulf-marketing.com/" target="_blank" class="credit">تسويق الخليج</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating buttons -->
+<div class="floating-btns">
+  <a href="https://wa.me/966500000000" class="fbtn whatsapp" aria-label="واتساب">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.77.46 3.45 1.27 4.91L2 22l5.31-1.39a9.9 9.9 0 004.73 1.2h.01c5.46 0 9.9-4.45 9.9-9.91A9.85 9.85 0 0012.04 2zm5.78 14.13c-.24.68-1.4 1.3-1.93 1.38-.49.08-1.11.11-1.79-.11-.41-.13-.94-.31-1.62-.6-2.85-1.23-4.71-4.1-4.85-4.29-.14-.19-1.16-1.54-1.16-2.94 0-1.4.73-2.08.99-2.37.26-.28.57-.35.76-.35h.55c.18 0 .42-.07.65.5.24.58.83 2.01.9 2.16.07.15.12.32.02.51-.1.19-.15.32-.3.49-.15.17-.31.38-.45.51-.15.14-.3.3-.13.59.17.28.76 1.25 1.63 2.02 1.12.99 2.07 1.3 2.35 1.44.28.14.45.12.61-.07.17-.19.71-.83.9-1.11.19-.28.38-.23.64-.14.26.09 1.68.79 1.97.94.28.14.47.21.54.33.07.12.07.7-.17 1.38z"/></svg>
+  </a>
+  <a href="tel:+966500000000" class="fbtn call" aria-label="اتصال">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M6.6 10.8c1.4 2.8 3.7 5.1 6.5 6.5l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C9.5 21 3 14.5 3 6.6c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1.1L6.6 10.8z"/></svg>
+  </a>
+</div>
+
+<script>
+// Loader
+window.addEventListener('load', ()=>{
+  setTimeout(()=>{document.getElementById('loader').classList.add('hide');}, 600);
+});
+
+// Header scroll
+const header = document.getElementById('siteHeader');
+window.addEventListener('scroll', ()=>{
+  header.classList.toggle('scrolled', window.scrollY > 40);
+});
+
+// Mobile nav
+const menuToggle = document.getElementById('menuToggle');
+const mobileNav = document.getElementById('mobileNav');
+const closeMobile = document.getElementById('closeMobile');
+menuToggle.addEventListener('click', ()=>mobileNav.classList.add('open'));
+closeMobile.addEventListener('click', ()=>mobileNav.classList.remove('open'));
+mobileNav.querySelectorAll('a').forEach(a=>a.addEventListener('click', ()=>mobileNav.classList.remove('open')));
+
+// Scroll reveal
+const reveals = document.querySelectorAll('.reveal');
+const io = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+  });
+}, {threshold:0.15});
+reveals.forEach(r=>io.observe(r));
+
+// Counters
+const counters = document.querySelectorAll('.counter-num');
+const cio = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      const el = e.target;
+      const target = +el.dataset.target;
+      let cur = 0;
+      const step = Math.max(1, Math.floor(target/60));
+      const t = setInterval(()=>{
+        cur += step;
+        if(cur >= target){ cur = target; clearInterval(t); }
+        el.textContent = cur;
+      }, 25);
+      cio.unobserve(el);
+    }
+  });
+}, {threshold:0.4});
+counters.forEach(c=>cio.observe(c));
+
+// FAQ accordion
+document.querySelectorAll('.faq-item').forEach(item=>{
+  item.querySelector('.faq-q').addEventListener('click', ()=>{
+    const isActive = item.classList.contains('active');
+    document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('active'));
+    if(!isActive) item.classList.add('active');
+  });
+});
+
+// Lightbox
+function openLightbox(src){
+  document.getElementById('lightbox-img').src = src;
+  document.getElementById('lightbox').style.display = 'flex';
+}
+function closeLightbox(){
+  document.getElementById('lightbox').style.display = 'none';
+}
+</script>
+
+</body>
+</html>
